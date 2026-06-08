@@ -18,15 +18,6 @@ EliteRide is a next-generation marketplace for premium chauffeur services, airpo
 - **Database & Auth**: [Firebase](https://firebase.google.com/) for real-time synchronization and secure access.
 - **Icons**: [Lucide React](https://lucide.dev/)
 
-## Getting Started
-
-First, run the development server:
-
-```bash
-npm run dev
-```
-
-Open [http://localhost:9002](http://localhost:9002) with your browser to see the EliteRide dashboard.
 
 ## AI Flows
 
@@ -37,4 +28,4 @@ The application leverages Genkit flows located in `src/ai/flows/`:
 
 ---
 
-Built with precision at Firebase Studio.
+Built by Valentina Kiyungi
